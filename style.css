@@ -1,0 +1,17 @@
+/* Element Selector: Targets all <p> tags */
+p {
+  color: #333333;
+  font-size: 16px;
+}
+
+/* Class Selector: Targets any element with class="highlight" */
+.highlight {
+  background-color: yellow;
+  font-weight: bold;
+}
+
+/* ID Selector: Targets the single element with id="main-header" */
+#main-header {
+  text-align: center;
+  border-bottom: 2px solid black;
+}
